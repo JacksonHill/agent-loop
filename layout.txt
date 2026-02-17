@@ -1,0 +1,13 @@
+.
+├── agent_loop.sh
+├── bootstrap.md
+├── task.md
+├── plan.md
+├── progress.md
+├── memory.md
+├── reports/
+│   ├── test_report.txt
+│   └── runtime_output.txt
+├── src/
+├── tests/
+└── DONE.flag
